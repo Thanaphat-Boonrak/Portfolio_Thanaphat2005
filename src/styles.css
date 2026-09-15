@@ -1,12 +1,12 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
-html {
-  scroll-behavior: smooth;
-}
+@theme {
+    --font-display: "Space Grotesk", sans-serif;
+    --font-body: "Inter", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
 
-body {
-  background: #12151b;
-  color: #e5e5e5;
+    --color-ink: #12151b;
+    --color-surface: #191d25;
+    --color-border: #262b34;
+    --color-accent: #6f8cff;
 }
